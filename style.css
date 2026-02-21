@@ -1,0 +1,118 @@
+ /* style.css designs */
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(to bottom, #3e2c1c, #1e1208);
+    color: #f5e6c8;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 38px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px black;
+}
+/* button styles */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #8b0000;
+    color: white;
+    border: 2px solid gold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b22222;
+}
+
+/* Loader */
+.loader {
+    margin: 30px auto;
+    border: 6px solid #5c3a1e;
+    border-top: 6px solid gold;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+}
+
+.hidden {
+    display: none;
+}
+/* Spin animation for loader */
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    background: #5c3a1e;
+    border: 3px solid #d4af37;
+    border-radius: 12px;
+    width: 280px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    transition: transform 0.3s ease;
+}
+/* Scale up card on hover */
+.card:hover {
+    transform: scale(1.05);
+}
+
+.name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.email {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.city {
+    font-style: italic;
+    color: #e6c200;
+}
+
+/* Particle */
+.particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: gold;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: floatUp 1s ease-out forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-40px) scale(0.5);
+    }
+}
+
+.error {
+    color: red;
+    font-size: 18px;
+    margin-top: 20px;
+}
